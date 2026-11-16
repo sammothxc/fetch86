@@ -1,0 +1,6 @@
+# build output
+/fetch86
+*.o
+
+# generated from logo.txt by the Makefile
+/logo.h
