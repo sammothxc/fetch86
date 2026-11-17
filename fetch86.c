@@ -22,7 +22,7 @@
 #define CFGFILE     "/etc/fetch86.cfg"
 
 #define SCREENW     79 /* never print in the last column */
-#define GAP         3  /* spaces between logo and info */
+#define GAP         4  /* spaces between logo and info */
 #define MAXLOGO     20 /* max logo lines */
 #define LOGOW       40 /* max logo width */
 #define MAXINFO     18 /* max info lines */
