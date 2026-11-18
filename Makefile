@@ -1,9 +1,9 @@
 # fetch86 - system information fetch for ELKS
 #
 # Standalone build against an ELKS source tree using ia16-elf-gcc.
-#   make                    build fetch86
+#   make                    build fetch86 (installed as fetch)
 #   make ELKS=/path/to/elks use a different ELKS tree
-#   make install            copy into the ELKS tree's target/ rootfs
+#   make install            copy into the ELKS tree's target/ rootfs as /bin/fetch
 
 ELKS ?= $(HOME)/elks
 
@@ -36,7 +36,7 @@ logo.h: logo.txt
 	$(CC) $(CFLAGS) -c -o $@ $<
 
 install: fetch86
-	cp fetch86 $(ELKS)/target/bin/fetch86
+	cp fetch86 $(ELKS)/target/bin/fetch
 
 clean:
 	rm -f fetch86 logo.h $(OBJS)

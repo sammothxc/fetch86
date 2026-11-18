@@ -14,13 +14,14 @@ On ELKS systems with EPT:
 ```
 ept install fetch86
 ```
+This installs the `fetch` command.
 
 ### Usage
 
 ```
-fetch86 [-n] [-c config] [-l logo]
+fetch [-n] [-c config] [-l logo]
   -n         no color
-  -c config  read config file instead of /etc/fetch86.cfg
+  -c config  read config file instead of /etc/fetch.cfg
   -l logo    elk, text, none, or /path/to/file
 ```
 
@@ -28,8 +29,8 @@ Color is also turned off automatically when output isn't a terminal.
 
 ### Configuration
 
-Settings are read from `/etc/fetch86.cfg` if it exists. Every setting is
-optional; see `fetch86.cfg` for a commented example.
+Settings are read from `/etc/fetch.cfg` if it exists. Every setting is
+optional; see `fetch.cfg` for a commented example.
 
 | Key     | Values                                                   | Default   |
 |---------|----------------------------------------------------------|-----------|

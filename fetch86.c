@@ -2,7 +2,7 @@
  * fetch86 - system information fetch for ELKS
  *
  * Prints an ASCII logo on the left and system specs on the right.
- * Optional configuration is read from /etc/fetch86.cfg
+ * Installed as /bin/fetch. Optional configuration is read from /etc/fetch.cfg
  */
 #include <linuxmt/mem.h>
 #include <linuxmt/segment.h>
@@ -19,7 +19,7 @@
 #include <sys/mount.h>
 #include <sys/utsname.h>
 
-#define CFGFILE     "/etc/fetch86.cfg"
+#define CFGFILE     "/etc/fetch.cfg"
 
 #define SCREENW     79 /* never print in the last column */
 #define GAP         4  /* spaces between logo and info */
@@ -335,7 +335,7 @@ static void print_all(void)
 
 static void usage(void)
 {
-    fprintf(stderr, "usage: fetch86 [-n] [-c config] [-l logo]\n"
+    fprintf(stderr, "usage: fetch [-n] [-c config] [-l logo]\n"
         "  -n         no color\n"
         "  -c config  read config file instead of " CFGFILE "\n"
         "  -l logo    elk, text, none, or /path/to/file\n");
